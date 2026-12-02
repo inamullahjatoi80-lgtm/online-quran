@@ -1,0 +1,6 @@
+{
+  "name": "Hafiz Waqar Ahmed — Online Quran Classes",
+  "description": "Peaceful, trustworthy online Quran classes with Hafiz Waqar Ahmed for children and adults. Noorani Qaida, Quran reading, Tajweed, Hifz, and recitation improvement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
